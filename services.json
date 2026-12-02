@@ -40,7 +40,7 @@
         },
         {
           "question": "Who comes for the visit?",
-          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
+          "answer": "A well-qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
         }
       ]
     },
@@ -75,7 +75,7 @@
         },
         {
           "question": "Who comes for the visit?",
-          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
+          "answer": "A well-qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
         }
       ]
     },
@@ -241,7 +241,7 @@
         },
         {
           "question": "Are the nurses qualified?",
-          "answer": "Yes. Every Immidit nurse is BSc Nursing or GNM qualified, background-checked and trained for home visits."
+          "answer": "Yes. Every Immidit nurse is well qualified, background-checked and trained for home visits."
         },
         {
           "question": "Can I ask for a female nurse?",
@@ -288,7 +288,7 @@
         },
         {
           "question": "Who comes for the visit?",
-          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits."
+          "answer": "A well-qualified nurse, background-checked and trained for home visits."
         }
       ]
     },
@@ -419,7 +419,7 @@
         "Same time every day, as per your doctor’s schedule",
         "Trigger shot at the exact time prescribed",
         "Full cycle booked in advance",
-        "Female nurses, BSc Nursing / GNM qualified"
+        "Well-qualified female nurses"
       ],
       "faqs": [
         {
@@ -769,43 +769,6 @@
         "Every day, 7 AM to 12 midnight.",
         "Sealed Sterile Kit, opened in front of you.",
         "Pay after the visit. No payment to book."
-      ]
-    },
-    {
-      "id": "tetanus-vaccine",
-      "title": "Tetanus (TT) Vaccine",
-      "category": "vaccinations",
-      "durationMinutes": 10,
-      "prescriptionRequired": false,
-      "description": "Got a cut, wound or injury? A qualified nurse comes home, gives the TT injection and does free first aid on the wound. No clinic queue.",
-      "price": 299,
-      "originalPrice": 479,
-      "priceFrom": false,
-      "included": [
-        "Nurse at your door in 20 to 30 minutes",
-        "Consumables included",
-        "Free first aid for the wound",
-        "Sealed sterile kit opened in front of you",
-        "Male and female nurses available",
-        "Every day, 7 AM to 12 midnight"
-      ],
-      "faqs": [
-        {
-          "question": "What is included in ₹299?",
-          "answer": "The nurse visit and consumables like syringe, swabs and gloves, plus free first aid for the wound. We confirm the vaccine when you book."
-        },
-        {
-          "question": "When do I need a TT injection?",
-          "answer": "Usually after a cut, wound or injury, especially if your last tetanus shot was more than 5 years ago. If you are not sure, ask your doctor."
-        },
-        {
-          "question": "How fast can a nurse come?",
-          "answer": "Usually 20 to 30 minutes after booking, between 7 AM and 12 midnight."
-        },
-        {
-          "question": "Who comes for the visit?",
-          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits."
-        }
       ]
     },
     {
