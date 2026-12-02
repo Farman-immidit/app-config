@@ -1,0 +1,1411 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-02",
+  "currency": "INR",
+  "includes": [
+    "Qualified and experienced nurses",
+    "Nurse at your door in 20 to 30 minutes",
+    "Male and female nurses available",
+    "Sealed Sterile Kit, opened in front of you."
+  ],
+  "categories": [
+    {
+      "id": "injections",
+      "title": "Injections",
+      "shortTitle": "Injections",
+      "icon": {
+        "ios": "cross.vial",
+        "android": "medication"
+      },
+      "faqs": [
+        {
+          "question": "Do I need my doctor's advice?",
+          "answer": "Yes. Keep your doctor's written advice ready; the nurse checks it before giving the dose."
+        },
+        {
+          "question": "Are these prices the nurse visit charge?",
+          "answer": "Yes. The prices shown are the nurse visit charge. Medicines are extra, as per your prescription, except where it says included."
+        },
+        {
+          "question": "Do you give tetanus (TT) injections?",
+          "answer": "Yes. ₹299 nurse visit charge with consumables included, and free first aid for the wound."
+        },
+        {
+          "question": "Do you give rabies vaccine doses at home?",
+          "answer": "Yes. After the first visit to a doctor, our nurse gives each dose at home on the dates your doctor sets, and we remind you on WhatsApp before every dose."
+        },
+        {
+          "question": "Can you come for repeat doses?",
+          "answer": "Yes. Choose \"Daily injection\" and share the schedule; we plan the visits."
+        },
+        {
+          "question": "Who comes for the visit?",
+          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
+        }
+      ]
+    },
+    {
+      "id": "iv-drips",
+      "title": "IV drips",
+      "shortTitle": "IV drips",
+      "icon": {
+        "ios": "drop",
+        "android": "water_drop"
+      },
+      "faqs": [
+        {
+          "question": "What should I keep ready?",
+          "answer": "Your discharge summary or prescription, and the medicines and IV fluids from it. The nurse brings a sealed sterile kit and checks the prescription before starting."
+        },
+        {
+          "question": "My antibiotic is twice a day. Can you come morning and evening?",
+          "answer": "Yes. Tell us the dose times when you book and we plan every visit for the full course. We visit from 7 AM to 12 midnight, every day."
+        },
+        {
+          "question": "Can the same cannula be used for every dose?",
+          "answer": "Usually yes for a few days, if it is working and the site is clean. The nurse checks it at every visit and changes it when needed."
+        },
+        {
+          "question": "Can the nurse also change the catheter or feeding tube?",
+          "answer": "Yes. Book both together or tell the nurse during the visit. Each service is charged as listed."
+        },
+        {
+          "question": "How long does a drip take?",
+          "answer": "A 100 ml antibiotic drip takes about 30 minutes, 500 ml about an hour. The nurse stays till it is complete."
+        },
+        {
+          "question": "Who comes for the visit?",
+          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits. Female nurses are available for women patients."
+        }
+      ]
+    },
+    {
+      "id": "vaccinations",
+      "title": "Vaccinations",
+      "shortTitle": "Vaccines",
+      "icon": {
+        "ios": "syringe",
+        "android": "vaccines"
+      },
+      "faqs": [
+        {
+          "question": "Is the vaccine included in ₹349?",
+          "answer": "No. ₹349 is the nurse visit charge. The vaccine is charged separately, as per the vaccine your doctor has prescribed."
+        },
+        {
+          "question": "Do I need a prescription?",
+          "answer": "Yes. Our nurse gives the vaccine as per your doctor’s prescription and dose schedule."
+        },
+        {
+          "question": "Do you vaccinate children?",
+          "answer": "Yes. Our nurses vaccinate children, adults and the elderly at home."
+        },
+        {
+          "question": "Can I get the next doses at home too?",
+          "answer": "Yes. We remind you before each due dose and the nurse comes home for it."
+        },
+        {
+          "question": "Can a female nurse come?",
+          "answer": "Yes. For women patients we send a female nurse. Male and female nurses are both available."
+        }
+      ]
+    },
+    {
+      "id": "catheter-care",
+      "title": "Catheter care",
+      "shortTitle": "Catheter",
+      "icon": {
+        "ios": "cross.case",
+        "android": "medical_services"
+      },
+      "faqs": [
+        {
+          "question": "Can I ask for a female nurse?",
+          "answer": "Yes, tell us when booking and we will send a female nurse where available."
+        },
+        {
+          "question": "How often does a catheter need changing?",
+          "answer": "Long-term catheters are usually changed every 4 to 6 weeks, or as your doctor advised."
+        },
+        {
+          "question": "Is the price fixed?",
+          "answer": "The visit price is shown above. We confirm the exact price for your procedure before the nurse leaves."
+        },
+        {
+          "question": "Do you also care for bedridden patients?",
+          "answer": "Yes. The same visit can include a vitals check and bedsore care."
+        }
+      ]
+    },
+    {
+      "id": "heart-tests",
+      "title": "Heart tests",
+      "shortTitle": "ECG",
+      "icon": {
+        "ios": "waveform.path.ecg",
+        "android": "monitor_heart"
+      },
+      "faqs": [
+        {
+          "question": "When will I get the report?",
+          "answer": "On the spot. The nurse records the ECG at your home and hands you the report before leaving, so you can share it with your doctor straight away."
+        },
+        {
+          "question": "Is it the same as an ECG at a hospital?",
+          "answer": "Yes. It is a standard 12-lead ECG, the same method hospitals use, not a single-channel strip."
+        },
+        {
+          "question": "Can a female nurse do the ECG?",
+          "answer": "Yes. We have male and female nurses, and we send a female nurse for female patients."
+        },
+        {
+          "question": "How long does the visit take?",
+          "answer": "The ECG itself takes 10 to 15 minutes. The nurse also checks BP, blood sugar and SpO2 in the same visit."
+        },
+        {
+          "question": "How should the patient prepare?",
+          "answer": "No special preparation is needed. Wear a top that is easy to open or lift, since small sticky electrodes go on the chest, wrists and ankles. Avoid oil or lotion on the chest that day."
+        }
+      ]
+    },
+    {
+      "id": "wound-care",
+      "title": "Wound care",
+      "shortTitle": "Wound care",
+      "icon": {
+        "ios": "bandage",
+        "android": "healing"
+      },
+      "faqs": [
+        {
+          "question": "How often should the dressing be changed?",
+          "answer": "As your doctor advised. The nurse can come daily or on alternate days."
+        },
+        {
+          "question": "Can the nurse remove stitches too?",
+          "answer": "Yes. Choose \"Stitch removal\" once your doctor says the wound has healed."
+        },
+        {
+          "question": "Do you bring the dressing material?",
+          "answer": "Yes, the nurse brings a sealed sterile dressing kit."
+        },
+        {
+          "question": "Is it safe for diabetic patients?",
+          "answer": "Yes. Diabetic wounds need extra care and the nurse watches closely for infection."
+        }
+      ]
+    },
+    {
+      "id": "nebulisation",
+      "title": "Nebulisation",
+      "shortTitle": "Nebulisation",
+      "icon": {
+        "ios": "lungs",
+        "android": "pulmonology"
+      },
+      "faqs": [
+        {
+          "question": "How long does a session take?",
+          "answer": "Usually 10 to 15 minutes. The whole visit is about 30 minutes."
+        },
+        {
+          "question": "Do I need my doctor's advice?",
+          "answer": "Yes. Keep your doctor's note ready; the nurse follows it exactly."
+        },
+        {
+          "question": "Is it safe for elderly parents?",
+          "answer": "Yes. The nurse sits with them through the session and checks oxygen levels before and after."
+        },
+        {
+          "question": "Can you come again tomorrow?",
+          "answer": "Yes. Tell us the schedule your doctor gave and we will plan the visits."
+        }
+      ]
+    },
+    {
+      "id": "nursing",
+      "title": "Other nursing services",
+      "shortTitle": "Nursing",
+      "icon": {
+        "ios": "stethoscope",
+        "android": "stethoscope"
+      },
+      "faqs": [
+        {
+          "question": "How soon can a nurse reach me?",
+          "answer": "Usually within 20 to 30 minutes of booking, anywhere in Gurugram. You can also pick a later time today or tomorrow."
+        },
+        {
+          "question": "What are your timings?",
+          "answer": "Every day from 7 AM to 12 midnight, including Sundays."
+        },
+        {
+          "question": "Are the nurses qualified?",
+          "answer": "Yes. Every Immidit nurse is BSc Nursing or GNM qualified, background-checked and trained for home visits."
+        },
+        {
+          "question": "Can I ask for a female nurse?",
+          "answer": "Yes. We have male and female nurses, and we send a female nurse for female patients."
+        },
+        {
+          "question": "When do I pay?",
+          "answer": "After the visit. No payment is needed to book."
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "tetanus-injection",
+      "title": "Tetanus (TT) Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": false,
+      "description": "Got a cut, wound or injury? A qualified nurse comes home, gives the TT injection and does free first aid on the wound. No clinic queue.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Consumables included",
+        "Free first aid for the wound",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What is included in ₹299?",
+          "answer": "The nurse visit and consumables like syringe, swabs and gloves, plus free first aid for the wound. We confirm the vaccine when you book."
+        },
+        {
+          "question": "When do I need a TT injection?",
+          "answer": "Usually after a cut, wound or injury, especially if your last tetanus shot was more than 5 years ago. If you are not sure, ask your doctor."
+        },
+        {
+          "question": "How fast can a nurse come?",
+          "answer": "Usually 20 to 30 minutes after booking, between 7 AM and 12 midnight."
+        },
+        {
+          "question": "Who comes for the visit?",
+          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits."
+        }
+      ]
+    },
+    {
+      "id": "anti-rabies-injection",
+      "title": "Rabies Vaccine (Anti-Rabies Injection)",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Bitten or scratched by a dog, cat or monkey? A qualified nurse comes home and gives each dose on the dates your doctor sets, so you never miss one.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Every dose on your doctor's schedule",
+        "WhatsApp reminder before each dose",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What should I do right after a bite?",
+          "answer": "Wash the wound with soap and running water for 15 minutes and see a doctor. Then book us for the doses at home."
+        },
+        {
+          "question": "How many doses are needed?",
+          "answer": "Your doctor decides the schedule. Tell us the dates and we will come for each one."
+        },
+        {
+          "question": "Do you remind me?",
+          "answer": "Yes, we send a WhatsApp reminder before every dose."
+        },
+        {
+          "question": "Can you come the same day?",
+          "answer": "Yes, within 30 minutes of booking, between 7 AM and 12 midnight."
+        }
+      ]
+    },
+    {
+      "id": "vitamin-b12-injection",
+      "title": "B12 Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Low B12 or vitamin D? A qualified nurse comes home and gives the dose your doctor advised. Quick, clean, no clinic queue.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Consumables included",
+        "Given exactly as your doctor prescribed",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need my doctor's advice?",
+          "answer": "Yes. Keep your doctor's note ready; the nurse checks it before giving the dose."
+        },
+        {
+          "question": "What does it cost?",
+          "answer": "B12 injection: ₹299 nurse visit charge. D3 injection: ₹299 nurse visit charge, everything included."
+        },
+        {
+          "question": "Can I check my B12 and vitamin D levels first?",
+          "answer": "Yes. Our nurse can also collect a blood sample at home for a B12 and vitamin D test."
+        },
+        {
+          "question": "How often is it given?",
+          "answer": "Only as often as your doctor advises. Tell us the schedule and we plan the visits."
+        }
+      ]
+    },
+    {
+      "id": "vitamin-d3-injection",
+      "title": "D3 Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Low B12 or vitamin D? A qualified nurse comes home and gives the dose your doctor advised. Quick, clean, no clinic queue.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Consumables included",
+        "Given exactly as your doctor prescribed",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need my doctor's advice?",
+          "answer": "Yes. Keep your doctor's note ready; the nurse checks it before giving the dose."
+        },
+        {
+          "question": "What does it cost?",
+          "answer": "B12 injection: ₹299 nurse visit charge. D3 injection: ₹299 nurse visit charge, everything included."
+        },
+        {
+          "question": "Can I check my B12 and vitamin D levels first?",
+          "answer": "Yes. Our nurse can also collect a blood sample at home for a B12 and vitamin D test."
+        },
+        {
+          "question": "How often is it given?",
+          "answer": "Only as often as your doctor advises. Tell us the schedule and we plan the visits."
+        }
+      ]
+    },
+    {
+      "id": "im-injection",
+      "title": "Intramuscular (IM) Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Given in the muscle (arm or hip), exactly as your doctor advised.",
+      "price": 399,
+      "originalPrice": 639,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Repeat doses available",
+        "Done in about 10 minutes",
+        "Nurse follows your doctor's written advice",
+        "Sealed sterile kit opened in front of you"
+      ]
+    },
+    {
+      "id": "iv-injection",
+      "title": "IV Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Given in the vein by a qualified nurse, as your doctor advised.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Repeat doses available",
+        "Done in about 10 minutes",
+        "Nurse follows your doctor's written advice",
+        "Sealed sterile kit opened in front of you"
+      ]
+    },
+    {
+      "id": "ivf-injection",
+      "title": "IVF Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "In an IVF cycle every injection has a fixed time. A late or missed dose can affect egg growth and the whole cycle.\n\nOur female nurse reaches your home before your dose time and gives each injection exactly as per your doctor's advice and prescription.",
+      "price": 499,
+      "originalPrice": 799,
+      "priceFrom": false,
+      "included": [
+        "Nurse reaches before your dose time",
+        "Same time every day, as per your doctor’s schedule",
+        "Trigger shot at the exact time prescribed",
+        "Full cycle booked in advance",
+        "Female nurses, BSc Nursing / GNM qualified"
+      ],
+      "faqs": [
+        {
+          "question": "Why does the injection time matter so much?",
+          "answer": "Stimulation injections are given at the same time every day to keep hormone levels steady, and the trigger shot is timed to your egg retrieval, usually about 36 hours before it. A late or missed dose can affect egg maturity, so we plan every visit around your dose time."
+        },
+        {
+          "question": "How do you make sure the nurse is on time?",
+          "answer": "We take your exact dose times when you book, confirm the visit a day before, send a WhatsApp reminder, and the nurse reaches before the dose time."
+        },
+        {
+          "question": "When should I book the trigger shot?",
+          "answer": "As soon as your clinic tells you the trigger time. Call us on +91 89290 89262 so we can lock the nurse for that exact time."
+        },
+        {
+          "question": "What does the visit cost?",
+          "answer": "The nurse visit charge is ₹499 per visit. Keep the medicine your doctor prescribed ready at home."
+        },
+        {
+          "question": "Which IVF injections do you give?",
+          "answer": "The injections your fertility doctor prescribes: belly (subcutaneous) injections, pens, muscle (IM) injections like progesterone, and trigger shots."
+        },
+        {
+          "question": "Do I need a prescription?",
+          "answer": "Yes. Keep your doctor's prescription and the medicine ready at home; the nurse checks both before every dose and brings sterile supplies."
+        },
+        {
+          "question": "Will a female nurse come?",
+          "answer": "Yes, IVF visits are done by a female nurse."
+        },
+        {
+          "question": "Can you come for the full cycle?",
+          "answer": "Yes. Share your doctor's schedule on the call, and we book every visit in advance."
+        },
+        {
+          "question": "What hours do you visit?",
+          "answer": "Every day, 7 AM to 12 midnight, including Sundays, so late-evening trigger shots are covered."
+        }
+      ]
+    },
+    {
+      "id": "antibiotic-injection",
+      "title": "Antibiotic Injection",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "IM or IV, as your doctor prescribed. Price depends on the type; confirmed when you book.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": true,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Repeat doses available",
+        "Done in about 10 minutes",
+        "Nurse follows your doctor's written advice",
+        "Sealed sterile kit opened in front of you"
+      ]
+    },
+    {
+      "id": "daily-injection",
+      "title": "Daily Injection (Repeat Visits)",
+      "category": "injections",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Repeat visits on your doctor's schedule.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": true,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Repeat doses available",
+        "Done in about 10 minutes",
+        "Nurse follows your doctor's written advice",
+        "Sealed sterile kit opened in front of you"
+      ]
+    },
+    {
+      "id": "antibiotic-infusion",
+      "title": "Antibiotic Infusion (Monocef, Amikacin, Piptaz, Meropenem)",
+      "category": "iv-drips",
+      "durationMinutes": 30,
+      "prescriptionRequired": true,
+      "description": "The usual 100 ml antibiotic drip of about 30 minutes. The nurse checks or puts in the cannula, runs it at the prescribed speed and stays till it ends.",
+      "price": 599,
+      "originalPrice": 969,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "short-iv-infusion",
+      "title": "Short IV Infusion (Paracetamol, Metrogyl, Levoflox, Pan, MVI)",
+      "category": "iv-drips",
+      "durationMinutes": 30,
+      "prescriptionRequired": true,
+      "description": "For fever, pain, acidity, infection or multivitamin drips your doctor prescribed. About 30 minutes.",
+      "price": 599,
+      "originalPrice": 969,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "iv-fluids-500ml",
+      "title": "IV Fluids, 500 ml (NS / RL / DNS)",
+      "category": "iv-drips",
+      "durationMinutes": 60,
+      "prescriptionRequired": true,
+      "description": "For weakness, vomiting, loose motions or dehydration, as advised. About 60 minutes, nurse by your side.",
+      "price": 900,
+      "originalPrice": 1449,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "iv-fluids-1000ml",
+      "title": "IV Fluids, 1000 ml (NS / RL / DNS)",
+      "category": "iv-drips",
+      "durationMinutes": 100,
+      "prescriptionRequired": true,
+      "description": "A longer drip of about 100 minutes. The nurse watches it throughout.",
+      "price": 1300,
+      "originalPrice": 2099,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "long-iv-infusion",
+      "title": "Long Infusion, up to 3 Hours",
+      "category": "iv-drips",
+      "durationMinutes": 180,
+      "prescriptionRequired": true,
+      "description": "For slow drips your doctor wants run over 2 to 3 hours.",
+      "price": 1800,
+      "originalPrice": 2899,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "iron-infusion",
+      "title": "Iron Infusion (Iron Sucrose / Ferinject)",
+      "category": "iv-drips",
+      "durationMinutes": 150,
+      "prescriptionRequired": true,
+      "description": "For low haemoglobin, as prescribed. The nurse checks vitals and watches closely through the drip.",
+      "price": null,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "iv-injection-through-cannula",
+      "title": "IV Injection through Cannula",
+      "category": "iv-drips",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "A single IV injection from your prescription, given through the cannula.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "cannula-insertion",
+      "title": "Cannula Insertion or Change",
+      "category": "iv-drips",
+      "durationMinutes": 15,
+      "prescriptionRequired": true,
+      "description": "Cannula came out, blocked or swollen? The nurse puts in a fresh one so no dose is missed.",
+      "price": null,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "daily-antibiotic-course",
+      "title": "Daily or Twice-Daily Antibiotic Course",
+      "category": "iv-drips",
+      "durationMinutes": 30,
+      "prescriptionRequired": true,
+      "description": "Nurse visits for every dose, once or twice a day, for the full course. Lower price from the 5th visit.",
+      "price": 599,
+      "originalPrice": 969,
+      "priceFrom": true,
+      "included": [
+        "Qualified and experienced nurses",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Cannula insertion or change",
+        "Daily visits till the course ends"
+      ]
+    },
+    {
+      "id": "hpv-vaccine",
+      "title": "HPV Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Protects against cervical cancer and other HPV infections. Every dose on your schedule.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "hepatitis-vaccine",
+      "title": "Hepatitis Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Hepatitis A and B vaccines as prescribed, including the follow-up doses.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "bcg-vaccine",
+      "title": "BCG Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "The tuberculosis (TB) vaccine, usually given to newborns.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "rabies-vaccine",
+      "title": "Rabies Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Bitten or scratched by a dog, cat or monkey? A qualified nurse comes home and gives each dose on the dates your doctor sets, so you never miss one.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Every dose on your doctor's schedule",
+        "WhatsApp reminder before each dose",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What should I do right after a bite?",
+          "answer": "Wash the wound with soap and running water for 15 minutes and see a doctor. Then book us for the doses at home."
+        },
+        {
+          "question": "How many doses are needed?",
+          "answer": "Your doctor decides the schedule. Tell us the dates and we will come for each one."
+        },
+        {
+          "question": "Do you remind me?",
+          "answer": "Yes, we send a WhatsApp reminder before every dose."
+        },
+        {
+          "question": "Can you come the same day?",
+          "answer": "Yes, within 30 minutes of booking, between 7 AM and 12 midnight."
+        }
+      ]
+    },
+    {
+      "id": "chickenpox-vaccine",
+      "title": "Chickenpox Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Varicella vaccine for children and adults who have not had chickenpox.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "tetanus-vaccine",
+      "title": "Tetanus (TT) Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": false,
+      "description": "Got a cut, wound or injury? A qualified nurse comes home, gives the TT injection and does free first aid on the wound. No clinic queue.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Consumables included",
+        "Free first aid for the wound",
+        "Sealed sterile kit opened in front of you",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What is included in ₹299?",
+          "answer": "The nurse visit and consumables like syringe, swabs and gloves, plus free first aid for the wound. We confirm the vaccine when you book."
+        },
+        {
+          "question": "When do I need a TT injection?",
+          "answer": "Usually after a cut, wound or injury, especially if your last tetanus shot was more than 5 years ago. If you are not sure, ask your doctor."
+        },
+        {
+          "question": "How fast can a nurse come?",
+          "answer": "Usually 20 to 30 minutes after booking, between 7 AM and 12 midnight."
+        },
+        {
+          "question": "Who comes for the visit?",
+          "answer": "A BSc Nursing or GNM qualified nurse, background-checked and trained for home visits."
+        }
+      ]
+    },
+    {
+      "id": "flu-vaccine",
+      "title": "Flu (Influenza) Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "The yearly flu shot for children, adults and the elderly.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "pneumonia-vaccine",
+      "title": "Pneumonia (Pneumococcal) Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Advised for the elderly and people with long-term illness.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "polio-vaccine",
+      "title": "Polio Vaccine",
+      "category": "vaccinations",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "Polio doses for children as per the vaccination schedule.",
+      "price": 349,
+      "originalPrice": 559,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Female nurses for female patients.",
+        "Every day, 7 AM to 12 midnight.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "Pay after the visit. No payment to book."
+      ]
+    },
+    {
+      "id": "catheter-insertion-male",
+      "title": "Catheter Insertion (Male)",
+      "category": "catheter-care",
+      "durationMinutes": 40,
+      "prescriptionRequired": true,
+      "description": "A sterile urine catheter put in at home by a trained nurse.",
+      "price": 1449,
+      "originalPrice": 2339,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "catheter-insertion-female",
+      "title": "Catheter Insertion (Female)",
+      "category": "catheter-care",
+      "durationMinutes": 40,
+      "prescriptionRequired": true,
+      "description": "A sterile urine catheter put in at home. Female nurse available.",
+      "price": 1449,
+      "originalPrice": 2339,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "catheter-replacement",
+      "title": "Catheter Replacement",
+      "category": "catheter-care",
+      "durationMinutes": 40,
+      "prescriptionRequired": true,
+      "description": "Long-term catheters are usually changed every 4 to 6 weeks, or as your doctor advised.",
+      "price": 1449,
+      "originalPrice": 2339,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "catheter-removal",
+      "title": "Catheter Removal",
+      "category": "catheter-care",
+      "durationMinutes": 20,
+      "prescriptionRequired": false,
+      "description": "Safe removal at home once your doctor says it can come out.",
+      "price": 799,
+      "originalPrice": 1289,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "ng-tube-insertion",
+      "title": "Feeding Tube (Ryles / NG Tube) Insertion",
+      "category": "catheter-care",
+      "durationMinutes": 45,
+      "prescriptionRequired": true,
+      "description": "NG tube put in at home by a trained nurse, as prescribed.",
+      "price": 1449,
+      "originalPrice": 2339,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "enema",
+      "title": "Enema at Home",
+      "category": "catheter-care",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "Given at home with full privacy. Male and female nurses available.",
+      "price": 900,
+      "originalPrice": 1449,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "catheter-maintenance",
+      "title": "Catheter Care and Cleaning",
+      "category": "catheter-care",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "Cleaning and bag change for an existing catheter. We share the price before the visit.",
+      "price": null,
+      "priceFrom": false,
+      "included": [
+        "Done with full privacy at home",
+        "Gentle care for elderly and bedridden patients",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "ecg-at-home",
+      "title": "ECG at Home (12-Lead)",
+      "category": "heart-tests",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "Heart test (ECG / EKG, electrocardiogram) at home. A qualified nurse brings a portable 12-lead machine. No clinic queue, and you get the report on the spot.",
+      "price": 499,
+      "originalPrice": 799,
+      "priceFrom": false,
+      "included": [
+        "12-lead ECG, as accurate as a hospital",
+        "Instant report.",
+        "Female nurses for female patients.",
+        "Free BP, blood sugar and SpO2 check.",
+        "Sealed Sterile Kit, opened in front of you.",
+        "AI Risk Analysis of your report."
+      ]
+    },
+    {
+      "id": "holter-test-12-hour",
+      "title": "12-Hour Holter Test",
+      "category": "heart-tests",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse fits the Holter monitor at your home and it records your heart for 12 or 24 hours while you go about your day. Same Holter test as a hospital, without the hospital visit.",
+      "price": 3200,
+      "originalPrice": 4999,
+      "priceFrom": false,
+      "included": [
+        "Monitor fitted at home, no hospital visit",
+        "12 or 24 hour recording during your normal routine",
+        "Nurse comes back to remove the monitor",
+        "Female nurses for female patients",
+        "Sealed sterile electrodes opened in front of you",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What is a Holter test?",
+          "answer": "A Holter test records your heart rhythm (a continuous ECG) for 12 or 24 hours while you carry on with your normal day. It can catch irregular heartbeats that a short ECG can miss."
+        },
+        {
+          "question": "Is it the same as a Holter test at a hospital?",
+          "answer": "Yes. It is the same Holter test done in hospitals. The only difference is that the monitor is fitted at your home by our nurse."
+        },
+        {
+          "question": "How does the home visit work?",
+          "answer": "A nurse fits the small monitor and the chest stickers at your home, visits again at intervals to check it is recording properly, and removes it at the end of the test."
+        },
+        {
+          "question": "Can a female nurse do it?",
+          "answer": "Yes. For women patients we send a female nurse. Male and female nurses are both available."
+        },
+        {
+          "question": "What should the patient do during the test?",
+          "answer": "Carry on with your normal routine, keep the monitor dry, and note the time if you feel chest pain, a racing heartbeat or dizziness."
+        }
+      ]
+    },
+    {
+      "id": "holter-test-24-hour",
+      "title": "24-Hour Holter Test",
+      "category": "heart-tests",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse fits the Holter monitor at your home and it records your heart for 12 or 24 hours while you go about your day. Same Holter test as a hospital, without the hospital visit.",
+      "price": 5500,
+      "originalPrice": 8499,
+      "priceFrom": false,
+      "included": [
+        "Monitor fitted at home, no hospital visit",
+        "12 or 24 hour recording during your normal routine",
+        "Nurse comes back to remove the monitor",
+        "Female nurses for female patients",
+        "Sealed sterile electrodes opened in front of you",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "What is a Holter test?",
+          "answer": "A Holter test records your heart rhythm (a continuous ECG) for 12 or 24 hours while you carry on with your normal day. It can catch irregular heartbeats that a short ECG can miss."
+        },
+        {
+          "question": "Is it the same as a Holter test at a hospital?",
+          "answer": "Yes. It is the same Holter test done in hospitals. The only difference is that the monitor is fitted at your home by our nurse."
+        },
+        {
+          "question": "How does the home visit work?",
+          "answer": "A nurse fits the small monitor and the chest stickers at your home, visits again at intervals to check it is recording properly, and removes it at the end of the test."
+        },
+        {
+          "question": "Can a female nurse do it?",
+          "answer": "Yes. For women patients we send a female nurse. Male and female nurses are both available."
+        },
+        {
+          "question": "What should the patient do during the test?",
+          "answer": "Carry on with your normal routine, keep the monitor dry, and note the time if you feel chest pain, a racing heartbeat or dizziness."
+        }
+      ]
+    },
+    {
+      "id": "wound-dressing",
+      "title": "Wound Dressing",
+      "category": "wound-care",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "Cuts, scrapes and small wounds cleaned and dressed with sterile material.",
+      "price": 399,
+      "originalPrice": 649,
+      "priceFrom": false,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "post-surgery-wound-care",
+      "title": "Post-Surgery Wound Care",
+      "category": "wound-care",
+      "durationMinutes": 45,
+      "prescriptionRequired": true,
+      "description": "Dressing after an operation, as your surgeon advised. Price depends on the wound and number of visits.",
+      "price": 599,
+      "originalPrice": 969,
+      "priceFrom": true,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "diabetic-wound-care",
+      "title": "Diabetic Wound Dressing",
+      "category": "wound-care",
+      "durationMinutes": 45,
+      "prescriptionRequired": true,
+      "description": "Careful cleaning and dressing for slow-healing diabetic wounds.",
+      "price": 499,
+      "originalPrice": 809,
+      "priceFrom": false,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "burn-wound-dressing",
+      "title": "Burn Dressing",
+      "category": "wound-care",
+      "durationMinutes": 40,
+      "prescriptionRequired": true,
+      "description": "Gentle cleaning and dressing of burn wounds.",
+      "price": 499,
+      "originalPrice": 809,
+      "priceFrom": false,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "bedsore-care",
+      "title": "Bedsore Care",
+      "category": "wound-care",
+      "durationMinutes": 45,
+      "prescriptionRequired": false,
+      "description": "Pressure wound cleaning and dressing for bedridden patients.",
+      "price": 899,
+      "originalPrice": 1449,
+      "priceFrom": false,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "stitch-removal",
+      "title": "Stitch Removal",
+      "category": "wound-care",
+      "durationMinutes": 20,
+      "prescriptionRequired": false,
+      "description": "Up to 4 stitches, then ₹199 per extra stitch. Dressing not included.",
+      "price": 599,
+      "originalPrice": 969,
+      "priceFrom": false,
+      "included": [
+        "Nurse checks the wound for infection every visit",
+        "Repeat visits on the schedule your doctor advised",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "home-nebulisation",
+      "title": "Nebulisation at Home",
+      "category": "nebulisation",
+      "durationMinutes": 30,
+      "prescriptionRequired": true,
+      "description": "Cough, wheezing or tight chest? A qualified nurse brings a nebuliser home and gives the nebulisation your doctor advised, so you can breathe easier without a clinic visit.",
+      "price": 199,
+      "originalPrice": 319,
+      "priceFrom": false,
+      "included": [
+        "Nurse brings the nebuliser machine",
+        "Oxygen level (SpO2) checked before and after",
+        "Gentle with elders and children",
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available"
+      ]
+    },
+    {
+      "id": "suction",
+      "title": "Suction",
+      "category": "nursing",
+      "durationMinutes": 20,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "first-aid",
+      "title": "First Aid",
+      "category": "nursing",
+      "durationMinutes": 20,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "elderly-care-visit",
+      "title": "Elderly Care Visit",
+      "category": "nursing",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "colostomy-bag-change",
+      "title": "Colostomy Bag Change",
+      "category": "nursing",
+      "durationMinutes": 30,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "insulin-injection",
+      "title": "Insulin Injection",
+      "category": "nursing",
+      "durationMinutes": 10,
+      "prescriptionRequired": true,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    },
+    {
+      "id": "blood-sample-collection",
+      "title": "Blood Test at Home (Sample Collection)",
+      "category": "nursing",
+      "durationMinutes": 15,
+      "prescriptionRequired": false,
+      "description": "A trained nurse collects the sample at your home with a sealed sterile kit. The lab report comes to your WhatsApp.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Nurse at your door in 20 to 30 minutes",
+        "Sealed sterile kit opened in front of you",
+        "Sample collected at home, no lab visit",
+        "Report on WhatsApp, usually within 6 hours",
+        "Male and female nurses available",
+        "Every day, 7 AM to 12 midnight"
+      ],
+      "faqs": [
+        {
+          "question": "Do I need to fast?",
+          "answer": "Only for some tests. Lipid profile and fasting sugar need 10 to 12 hours without food (water is fine). HbA1c, thyroid and most others do not."
+        },
+        {
+          "question": "Can you collect early in the morning?",
+          "answer": "Yes. Visits start from 7 AM, which suits fasting tests."
+        },
+        {
+          "question": "How do I tell you which tests?",
+          "answer": "Tell us on the call or WhatsApp after booking."
+        },
+        {
+          "question": "When will the report come?",
+          "answer": "Most reports reach your WhatsApp within 6 hours of collection."
+        }
+      ]
+    },
+    {
+      "id": "bp-sugar-check",
+      "title": "BP and Sugar Check",
+      "category": "nursing",
+      "durationMinutes": 15,
+      "prescriptionRequired": false,
+      "description": "A qualified nurse at your door in 20 to 30 minutes, every day from 7 AM to 12 midnight.",
+      "price": 299,
+      "originalPrice": 479,
+      "priceFrom": false,
+      "included": [
+        "Qualified and experienced nurses",
+        "Nurse at your door in 20 to 30 minutes",
+        "Male and female nurses available",
+        "Sealed Sterile Kit, opened in front of you."
+      ]
+    }
+  ]
+}
