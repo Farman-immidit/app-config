@@ -293,43 +293,6 @@
       ]
     },
     {
-      "id": "anti-rabies-injection",
-      "title": "Rabies Vaccine (Anti-Rabies Injection)",
-      "category": "injections",
-      "durationMinutes": 10,
-      "prescriptionRequired": true,
-      "description": "Bitten or scratched by a dog, cat or monkey? A qualified nurse comes home and gives each dose on the dates your doctor sets, so you never miss one.",
-      "price": 299,
-      "originalPrice": 479,
-      "priceFrom": false,
-      "included": [
-        "Nurse at your door in 20 to 30 minutes",
-        "Every dose on your doctor's schedule",
-        "WhatsApp reminder before each dose",
-        "Sealed sterile kit opened in front of you",
-        "Male and female nurses available",
-        "Every day, 7 AM to 12 midnight"
-      ],
-      "faqs": [
-        {
-          "question": "What should I do right after a bite?",
-          "answer": "Wash the wound with soap and running water for 15 minutes and see a doctor. Then book us for the doses at home."
-        },
-        {
-          "question": "How many doses are needed?",
-          "answer": "Your doctor decides the schedule. Tell us the dates and we will come for each one."
-        },
-        {
-          "question": "Do you remind me?",
-          "answer": "Yes, we send a WhatsApp reminder before every dose."
-        },
-        {
-          "question": "Can you come the same day?",
-          "answer": "Yes, within 30 minutes of booking, between 7 AM and 12 midnight."
-        }
-      ]
-    },
-    {
       "id": "vitamin-b12-injection",
       "title": "B12 Injection",
       "category": "injections",
